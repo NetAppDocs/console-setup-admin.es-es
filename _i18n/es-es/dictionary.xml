@@ -6799,4 +6799,6 @@
   <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">Gestiona un caso existente seleccionando <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> y eligiendo una de las opciones disponibles:</block>
   <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="aa7952947f2f2d7cb2dcd5ddc42a073d" category="paragraph">Este es un ID generado por el sistema que se asocia a tu correo electrónico. En la página *NSS Management*, puedes mostrar tu correo electrónico desde el menú <block ref="d00df858be0e189f33694973d72292d4" category="inline-image-macro-rx" type="image"></block>.</block>
+  <block id="0c5289282af3e5447a218d6867cd363a" category="list-text">Si alguna vez necesitas actualizar tus tokens de credenciales de inicio de sesión, también hay una opción *Actualizar credenciales* en el menú <block ref="d00df858be0e189f33694973d72292d4" category="inline-image-macro-rx" type="image"></block>.</block>
 </blocks>
