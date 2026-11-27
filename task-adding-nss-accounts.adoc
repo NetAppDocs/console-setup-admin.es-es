@@ -62,10 +62,10 @@ NOTE: NetApp utiliza Microsoft Entra ID como proveedor de identidad para servici
 Tras iniciar sesión correctamente, NetApp almacenará el nombre de usuario NSS.
 
 +
-Esta es una identificación generada por el sistema que se asigna a su correo electrónico.  En la página *Administración de NSS*, puede mostrar su correo electrónico desde elimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Un icono de tres puntos horizontales"] menú.
+Este es un ID generado por el sistema que se asocia a tu correo electrónico. En la página *NSS Management*, puedes mostrar tu correo electrónico desde el menú image:icon-nss-menu.png["Un icono de tres puntos horizontales"].
 
 +
-** Si alguna vez necesita actualizar sus tokens de credenciales de inicio de sesión, también hay una opción *Actualizar credenciales* en elimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Un icono de tres puntos horizontales"] menú.
+** Si alguna vez necesitas actualizar tus tokens de credenciales de inicio de sesión, también hay una opción *Actualizar credenciales* en el menú image:icon-nss-menu.png["Un icono de tres puntos horizontales"].
 +
 Si usas esta opción, se te pedirá que vuelvas a iniciar sesión. Ten en cuenta que el token de estas cuentas caduca después de 90 días. Se publicará una notificación para avisarte de esto.
 
