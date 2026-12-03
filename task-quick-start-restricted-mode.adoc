@@ -129,7 +129,7 @@ Tenga en cuenta lo siguiente:
 
 * Trae tu propia bebida
 +
-Para Cloud Volumes ONTAP, BYOL admite tanto las licencias basadas en capacidad como las licencias basadas en nodos.
+En el caso de Cloud Volumes ONTAP, con BYOL solo se admite la concesión de licencias basada en la capacidad.
 
 
 | No 

@@ -1160,7 +1160,6 @@
   <block id="7fe4c05710aa3ce341a005ab26b2dfdf" category="list-text">Para Cloud Volumes ONTAP, solo se admiten licencias basadas en capacidad.</block>
   <block id="a5d9109cf2a557dd2c28d954ee774fd8" category="list-text">En Azure, no se admiten contratos anuales con regiones gubernamentales.</block>
   <block id="b650b6a0e30782e5c59c3db6f2644347" category="list-text">Trae tu propia bebida</block>
-  <block id="762e4ad93da7526b1209d0aed9dd1b9d" category="paragraph">Para Cloud Volumes ONTAP, BYOL admite tanto las licencias basadas en capacidad como las licencias basadas en nodos.</block>
   <block id="838ac5ba738d283ecc822963f2f2d06a" category="list-text">Cómo empezar a utilizar el modo restringido</block>
   <block id="999ae70b12514c648b606bf0f3afabcb" category="inline-link-macro">Aprenda cómo comenzar a utilizar el modo restringido</block>
   <block id="aa200c19289e5050e77edc0bccc67c2b" category="cell">Área de productos</block>
@@ -5253,9 +5252,7 @@
   <block id="a00e8da6f2ef49b19a8e29dabe72308c" category="cell">Sí* (no es necesario si se replica de ONTAP on-premises a ONTAP on-premises)</block>
   <block id="cfab1ba8c67c7c838db98d666f02a132" category="cell">--</block>
   <block id="f4c24ff9a6eed35a6103620418728351" category="list-text">Solo BYOL es compatible con el modo privado.</block>
-  <block id="060238ee46c683d291e5e6499562da94" category="paragraph">Para Cloud Volumes ONTAP BYOL, solo se admite la concesión de licencias basada en nodos. No se admite la concesión de licencias basada en capacidad. Como no hay una conexión a internet saliente disponible, necesitas cargar manualmente tu archivo de licencias de Cloud Volumes ONTAP en la NetApp Console.</block>
   <block id="5f9f1c95fd759ee94e03d75b38ad2687" category="inline-link">Aprende cómo añadir licencias</block>
-  <block id="2930700c460007635353231a13984ee4" category="paragraph"><block ref="2930700c460007635353231a13984ee4" category="inline-link-rx"></block></block>
   <block id="c5aed2c864c903761bd0e24c92279350" category="list-text">Modo privado instalado on-premises</block>
   <block id="1c6c64dc92029867c550924bc606f7a7" category="list-text">En modo privado, NetApp Backup and Recovery solo admite backup y restauración de datos de volumen ONTAP.<block ref="764b29f6c7a40f8d3e7ca63270cbd6c5" category="inline-link-rx"></block></block>
   <block id="1b021f96102834ba370c95f2fe7f48a9" category="list-text">No se admite la copia de seguridad ni la restauración de datos de aplicaciones ni de datos de máquinas virtuales.</block>
@@ -6801,4 +6798,6 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp aplicación NetApp Console (acceso a internet o VM)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">VM de implementación local de NetApp Console</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">El tráfico de gestión permanece en tu entorno, excepto los mensajes de AutoSupport, las copias de seguridad de Backup and Recovery en Amazon S3 o Azure Blob Storage y las solicitudes al endpoint del modelo de lenguaje de gran tamaño que configures</block>
+  <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">En el caso de Cloud Volumes ONTAP, con BYOL solo se admite la concesión de licencias basada en la capacidad.</block>
+  <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
 </blocks>
